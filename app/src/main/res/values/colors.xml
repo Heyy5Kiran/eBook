@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_primary">#FF0A1D37</color>
+    <color name="royal_blue">#FF1D4ED8</color>
+    <color name="accent_orange">#FFF97316</color>
+    <color name="surface_light">#FFF8FAFC</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

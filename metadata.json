@@ -1,0 +1,6 @@
+{
+  "name": "Chakrir Bazar",
+  "description": "Chakrir Bazar (চাকরির বাজার) — Bangladesh job circular portal, PDF eBook library, built-in offline PDF reader, and cloud backend suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

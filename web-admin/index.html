@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chakrir Bazar — Web Admin Panel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Login View -->
+  <div id="login-view" class="auth-shell">
+    <div class="auth-card">
+      <div class="brand-mark">CB</div>
+      <h1>Chakrir Bazar Admin</h1>
+      <p class="muted">চাকরির বাজার • Role-Based Cloud Management Panel</p>
+      <div id="login-error" class="alert hidden"></div>
+      <form id="login-form">
+        <label>FastAPI Backend URL (HTTPS)
+          <input type="url" id="api-url" placeholder="https://chakrir-bazar-api.onrender.com" required />
+        </label>
+        <label>Admin Email
+          <input type="email" id="login-email" placeholder="admin@chakrirbazar.app" required />
+        </label>
+        <label>Password
+          <input type="password" id="login-password" required />
+        </label>
+        <button type="submit" class="btn-primary">Sign In Securely</button>
+      </form>
+      <p class="tiny muted">Tokens stay strictly in memory (never written to localStorage). Server enforces Super Admin / Admin / Moderator / Editor roles.</p>
+    </div>
+  </div>
+
+  <!-- Authenticated Admin Shell -->
+  <div id="app-shell" class="admin-shell hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark sm">CB</div>
+        <div>
+          <strong>Chakrir Bazar</strong>
+          <div class="tiny muted-light">Admin Console</div>
+        </div>
+      </div>
+      <nav id="sidebar-nav" class="nav-list">
+        <button data-section="dashboard" class="active">Dashboard</button>
+        <button data-section="books">Books Management</button>
+        <button data-section="bulk-upload">Multiple PDF Upload</button>
+        <button data-section="jobs">Job Circulars</button>
+        <button data-section="news">News Review</button>
+        <button data-section="users">User Management</button>
+        <button data-section="categories">Categories</button>
+        <button data-section="notifications">Notifications</button>
+        <button data-section="analytics">Analytics</button>
+        <button data-section="roles">Admin Roles</button>
+        <button data-section="audit">Audit Logs</button>
+        <button data-section="storage">Storage Settings</button>
+        <button data-section="settings">App Settings</button>
+      </nav>
+      <button id="logout-btn" class="btn-outline-light">Logout</button>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <h2 id="section-title">Dashboard</h2>
+        <div id="admin-badge" class="badge">Admin</div>
+      </header>
+      <div id="status-toast" class="toast hidden"></div>
+      <section id="section-root" class="section-body"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

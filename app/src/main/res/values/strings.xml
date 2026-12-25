@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chakrir Bazar</string>
+    <string name="app_name_bn">চাকরির বাজার</string>
+    <string name="tagline">Bangladesh Job Circulars &amp; PDF eBooks</string>
+    <string name="tagline_bn">বাংলাদেশের চাকরির বিজ্ঞপ্তি ও পিডিএফ ই-বুক</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_downloads">Offline</string>
+    <string name="nav_profile">Profile</string>
+</resources>
